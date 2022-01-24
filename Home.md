@@ -100,3 +100,12 @@ code = 400 / message = Your site-id(指定した識別子) does not match in the
 ```
 2022/01/19 17:33:56:status code = 403 / reason = {"errors":[{"code":"0005","message":"/mi-distcomp-api/calc-requestへの実行権限がありません。"}]}
 ```
+
+## テスト終了
+終了するときはctrlキーとCキーを同時押して、終了します。
+```
+Ctrl + C スクリプト停止要求受付。。。
+```
+と表示されるので、最大60秒後に終了します。
+
+※実際のワークフロー実行時にはワークフロー終了後に自動的にポーリングプログラムは停止します。  
