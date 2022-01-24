@@ -29,7 +29,7 @@ pipコマンドを利用して以下のコマンドをインストールする�
 * urllib3
 * インストール方法(root権限で行う)
   ```
-  # pip install request urllib3
+  # pip install requests urllib3
   ```
 
 ※なおバージョンの確認において、python3とした時にバージョンが表示された場合は``` pip ```の代わりに``` pip3 ```を使用する。  
