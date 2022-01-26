@@ -80,11 +80,12 @@ $ python3 mi-system-remote.py <識別子> https://nims.mintsys.jp <APIトーク�
   $ cd ~/
   $ tar xvfz brittle_fractuare_workflow.tar.gz
   ```
-* 環境変数
-  ```
-  $ MATHEMATICA11_2=<Mathematicaのインストールディレクトリ（例えば/opt/Wolfram/Mathematica/11.2/Executablesなど）
-  $ BRITTLE_FRACTURE_HOME : 展開、で展開した場所をフルパスで指定します。上記なら/home/<user>/misrc_brittle_factuare_workflowとなる。
-  ```
+## 環境変数
+お使いのシェルに以下の環境変数を設定します。
+* MATHEMATICA11_2：<Mathematicaのインストールディレクトリ（例えば/opt/Wolfram/Mathematica/11.2/Executablesなど）
+* BRITTLE_FRACTURE_HOME : 展開、で展開した場所をフルパスで指定します。上記なら/home/<user>/misrc_brittle_factuare_workflowとなる。
+* プロキシサーバー設定（必要な場合）
+  + https_proxy(またはHTTPS_PROXY)
 
 # 動作確認
 WebAPIのポーリングの動作確認を行います。「WebAPI用ポーリングプログラム」の「利用方法」にあるコマンドを実行します。外部計算を実行するユーザーで実行します。
