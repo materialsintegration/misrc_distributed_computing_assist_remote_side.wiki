@@ -7,7 +7,7 @@
 ## python
 WebAPI方式ではpython version3.xを推奨するので、この確認と必要ならインストールを行う。
 ### 確認方法
-以下のコマンドを実行してバージョン番号が表示されなかった（コマンドが見つかりません、またはcommand not found）または``` 2.x.x ```と表示された場合はpython 3.xをインストールする。
+以下のコマンドを実行してバージョン番号が表示されなかった（コマンドが見つかりませんorcommand not found）または``` 2.x.x ```と表示された場合はpython 3.xをインストールする。
 
 ※OSへのインストールとなるので、インストール方法などはシステム管理者などにお問い合わせください。
 
@@ -29,7 +29,7 @@ pipコマンドを利用して以下のコマンドをインストールする�
 * urllib3
 * インストール方法(root権限で行う)
   ```
-  # pip install requests urllib3
+  # pip install request urllib3
   ```
 
 ※なおバージョンの確認において、python3とした時にバージョンが表示された場合は``` pip ```の代わりに``` pip3 ```を使用する。  
@@ -37,14 +37,9 @@ pipコマンドを利用して以下のコマンドをインストールする�
 ## git
 MIntシステムのさまざまなスクリプトなどはgithubにおいて公開されている。これを取得するためにgitコマンドが必要となる。
 ### 確認方法
-以下のコマンドを実行して、コマンドが見つかりません、またはcommand not foundなどになった場合は、gitコマンドをインストールします。
-```
-git --version
-git version 1.x.x.x
-```
+以下のコマンドを実行して、コマンドが見つかりませんまたはcommand not foundなどになった場合は、gitコマンドをインストールします。
 
-※OSへのインストールとなるので、インストール方法などはシステム管理者などにお問い合わせください。  
-※gitのバージョンは特に指定はありません。表示されれば大丈夫です。
+※OSへのインストールとなるので、インストール方法などはシステム管理者などにお問い合わせください。
 
 # 必要資材のインストール
 必要資材は以下の２つです。
@@ -82,8 +77,9 @@ $ python3 mi-system-remote.py <識別子> https://nims.mintsys.jp <APIトーク�
   ```
 ## 環境変数
 お使いのシェルに以下の環境変数を設定します。
-* MATHEMATICA11_2：<Mathematicaのインストールディレクトリ（例えば/opt/Wolfram/Mathematica/11.2/Executablesなど）
+* MATHEMATICA11_2 ： <Mathematicaのインストールディレクトリ（例えば/opt/Wolfram/Mathematica/11.2/Executablesなど）
 * BRITTLE_FRACTURE_HOME : 展開、で展開した場所をフルパスで指定します。上記なら/home/<user>/misrc_brittle_factuare_workflowとなる。
+* QT_QPA_PLATFORM ： offscreenを指定する。
 * プロキシサーバー設定（必要な場合）
   + https_proxy(またはHTTPS_PROXY)
 
@@ -106,10 +102,10 @@ code = 400 / message = Your site-id(指定した識別子) does not match in the
 ```
 2022/01/19 17:33:56:status code = 403 / reason = {"errors":[{"code":"0005","message":"/mi-distcomp-api/calc-requestへの実行権限がありません。"}]}
 ```
-
-## テスト終了
+## 終了方法
 終了するときはctrlキーとCキーを同時押して、終了します。
 ```
 Ctrl + C スクリプト停止要求受付。。。
 ```
 と表示されるので、最大60秒後に終了します。
+
