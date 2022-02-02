@@ -77,9 +77,9 @@ $ python3 mi-system-remote.py <識別子> https://nims.mintsys.jp <APIトーク�
   ```
 ## 環境変数
 お使いのシェルに以下の環境変数を設定します。
-* MATHEMATICA11_2 ： <Mathematicaのインストールディレクトリ（例えば/opt/Wolfram/Mathematica/11.2/Executablesなど）
-* BRITTLE_FRACTURE_HOME : 展開、で展開した場所をフルパスで指定します。上記なら/home/<user>/misrc_brittle_factuare_workflowとなる。
-* QT_QPA_PLATFORM ： offscreenを指定する。
+* MATHEMATICA11_2 ： Mathematicaのインストールディレクトリ（例えば/opt/Wolfram/Mathematica/11.2/Executablesなど）
+* BRITTLE_FRACTURE_HOME : 展開、で展開した場所をフルパスで指定します。上記なら``` /home/<user>/misrc_brittle_factuare_workflow ```となる。
+* QT_QPA_PLATFORM ： ``` offscreen ```を指定する。
 * プロキシサーバー設定（必要な場合）
   + https_proxy(またはHTTPS_PROXY)
 
