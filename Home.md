@@ -83,6 +83,8 @@ $ python3 mi-system-remote.py <識別子> https://nims.mintsys.jp <APIトーク�
 * プロキシサーバー設定（必要な場合）
   + https_proxy(またはHTTPS_PROXY)
 
+※BRITTLE_FRACTURE_HOME を設定後、ここへ設定したパスをMIntシステムチームまでお知らせください。
+
 # 動作確認
 WebAPIのポーリングの動作確認を行います。「WebAPI用ポーリングプログラム」の「利用方法」にあるコマンドを実行します。外部計算を実行するユーザーで実行します。
 
